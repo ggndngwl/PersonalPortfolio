@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Gagan Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+  <nav>
+    <h1>Gagan Dangwal</h1>
+    <div class="menu-toggle" id="menu-toggle">
+      <i class="fas fa-bars"></i>
+    </div>
+    <ul id="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="resume.html">Resume</a></li>
+    </ul>
+  </nav>
+</header>
+
+  <!-- Contact Section -->
+<section class="contact-page">
+  <div class="contact-container">
+    <div class="contact-header">
+      <div class="contact-photo">
+        <img src="ggn.jpeg" alt="Gagan Profile Photo">
+      </div>
+      <div class="contact-text">
+        <h2>Contact Me</h2>
+        <p>Have questions or want to collaborate? I'd love to hear from you.</p>
+        <p>Mail me at <strong>gagandangwal619@gmail.com</strong> </p>
+      </div>
+    </div>
+
+    <div id="form-status"></div>
+
+    <form id="contact-form" novalidate>
+      <div class="form-group">
+        <input type="text" id="name" name="name" placeholder="Your Name" required>
+        <small class="error-text" id="name-error"></small>
+      </div>
+
+      <div class="form-group">
+        <input type="email" id="email" name="email" placeholder="Your Email" required>
+        <small class="error-text" id="email-error"></small>
+      </div>
+
+      <div class="form-group">
+        <textarea id="message" name="message" placeholder="Your Message" required></textarea>
+        <small class="error-text" id="message-error"></small>
+      </div>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
+
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Gagan | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
